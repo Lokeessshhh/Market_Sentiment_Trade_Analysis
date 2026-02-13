@@ -1,0 +1,101 @@
+{
+  "dataset_info": {
+    "sentiment_rows": 2644,
+    "trader_rows": 211224,
+    "merged_rows": 2340,
+    "unique_traders": 32,
+    "date_range": "2023-05-01 to 2025-05-01"
+  },
+  "statistical_tests": {
+    "daily_pnl": {
+      "fear_mean": 5328.818161336508,
+      "greed_mean": 3318.100729862654,
+      "t_statistic": 1.1545531008484307,
+      "p_value": 0.2484896587247132,
+      "significance": "ns"
+    },
+    "win_rate": {
+      "fear_mean": 0.36403251387116353,
+      "greed_mean": 0.34355875688487986,
+      "t_statistic": 1.049643770304552,
+      "p_value": 0.2940806821939087,
+      "significance": "ns"
+    },
+    "trade_count": {
+      "fear_mean": 98.15396825396826,
+      "greed_mean": 77.62808641975309,
+      "t_statistic": 1.732596167804104,
+      "p_value": 0.08340909477028655,
+      "significance": "ns"
+    },
+    "avg_leverage": {
+      "fear_mean": 3067.311399650856,
+      "greed_mean": 2043.607583262814,
+      "t_statistic": 2.5358990530801173,
+      "p_value": 0.011334392723642308,
+      "significance": "*"
+    },
+    "long_ratio": {
+      "fear_mean": 0.5189669719113174,
+      "greed_mean": 0.4715939063709217,
+      "t_statistic": 2.280633783430663,
+      "p_value": 0.022734406915921528,
+      "significance": "*"
+    },
+    "avg_trade_size": {
+      "fear_mean": 6465.730659680829,
+      "greed_mean": 4779.798712157173,
+      "t_statistic": 0.9275943858180214,
+      "p_value": 0.3537934314815029,
+      "significance": "ns"
+    }
+  },
+  "segment_counts": {
+    "leverage": {
+      "High Leverage": 16,
+      "Low Leverage": 16
+    },
+    "frequency": {
+      "Frequent Trader": 16,
+      "Infrequent Trader": 16
+    },
+    "consistency": {
+      "Loser": 16,
+      "Consistent Winner": 8,
+      "Inconsistent Winner": 8
+    }
+  },
+  "model_performance": {
+    "train_accuracy": 1.0,
+    "test_accuracy": 0.5592105263157895,
+    "top_features": [
+      {
+        "feature": "avg_trade_size",
+        "importance": 0.19905322302007555
+      },
+      {
+        "feature": "avg_leverage",
+        "importance": 0.19635572230661374
+      },
+      {
+        "feature": "trade_count",
+        "importance": 0.18164996672110945
+      }
+    ]
+  },
+  "clusters": {
+    "count": 4,
+    "names": [
+      "High-Volume High-Return",
+      "Conservative Low-Volume",
+      "High-Risk High-Loss",
+      "Balanced Steady"
+    ],
+    "distribution": {
+      "Conservative Low-Volume": 16,
+      "High-Volume High-Return": 8,
+      "High-Risk High-Loss": 4,
+      "Balanced Steady": 4
+    }
+  }
+}
